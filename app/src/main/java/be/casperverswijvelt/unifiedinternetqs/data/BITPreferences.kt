@@ -13,7 +13,7 @@ import be.casperverswijvelt.unifiedinternetqs.settings.TileChoiceOption
 import be.casperverswijvelt.unifiedinternetqs.settings.settings.FollowOption
 import be.casperverswijvelt.unifiedinternetqs.tilebehaviour.TileType
 import be.casperverswijvelt.unifiedinternetqs.util.AlertDialogData
-import be.casperverswijvelt.unifiedinternetqs.util.ShizukuUtil
+import be.casperverswijvelt.unifiedinternetqs.util.SheveryUtil
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
@@ -141,15 +141,15 @@ enum class ShellMethod(
             positiveButtonResource = R.string.ok
         )
     ),
-    SHIZUKU(
-        method = "shizuku",
-        nameResource = R.string.shizuku,
-        descriptionResource = R.string.shizuku_description,
-        isGranted = { ShizukuUtil.hasShizukuPermission() },
+    SHEVERY(
+        method = "shevery",
+        nameResource = R.string.shevery,
+        descriptionResource = R.string.shevery_description,
+        isGranted = { SheveryUtil.hasSheveryPermission() },
         alertDialog = AlertDialogData(
             iconResource = R.drawable.baseline_block_24,
-            titleResource = R.string.allow_shizuku_access,
-            messageResource = R.string.allow_shizuku_access_description,
+            titleResource = R.string.allow_shevery_access,
+            messageResource = R.string.allow_shevery_access_description,
             positiveButtonResource = R.string.ok
         )
     ),
@@ -158,7 +158,7 @@ enum class ShellMethod(
         nameResource = R.string.auto,
         isGranted = {
             Shell.isAppGrantedRoot() == true ||
-            ShizukuUtil.hasShizukuPermission()
+            SheveryUtil.hasSheveryPermission()
         }
     );
     companion object {

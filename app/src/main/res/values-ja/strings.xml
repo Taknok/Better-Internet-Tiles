@@ -34,7 +34,7 @@
     <string name="home">ホーム</string>
     <string name="app_info">アプリ情報</string>
     <string name="version">バージョン</string>
-    <string name="shizuku_description">Shevery は root 化されていないデバイスでも ADB を使用して、通常のアプリが昇格した権限でシステム API を直接利用できるようにします</string>
+    <string name="shevery_description">Shevery は root 化されていないデバイスでも ADB を使用して、通常のアプリが昇格した権限でシステム API を直接利用できるようにします</string>
     <string name="root_description">デバイスが root 化されている場合、シェルレベルのアクセスを取得する最も簡単な方法です</string>
     <string name="auto">自動</string>
     <string name="ok">OK</string>
@@ -60,9 +60,9 @@
     </plurals>
     <string name="allow_root_access">Root アクセスを許可</string>
     <string name="allow_root_access_description">root 管理アプリ（Magisk Manager など）で「Better Internet Tiles」アプリの root アクセスを許可してください</string>
-    <string name="allow_shizuku_access">Shevery アクセスを許可</string>
-    <string name="allow_shizuku_access_description">「Better Internet Tiles」に Shevery アプリへのアクセスが許可されており、Shevery のプロセスが実行中であることを確認してください</string>
-    <string name="auto_start_shizuku_description">デバイスの起動時に root 権限なしで Shevery を自動的に起動できることをご存知ですか？設定方法の詳細については、$$Reddit のスレッド$$をご覧ください。</string>
+    <string name="allow_shevery_access">Shevery アクセスを許可</string>
+    <string name="allow_shevery_access_description">「Better Internet Tiles」に Shevery アプリへのアクセスが許可されており、Shevery のプロセスが実行中であることを確認してください</string>
+    <string name="auto_start_shevery_description">デバイスの起動時に root 権限なしで Shevery を自動的に起動できることをご存知ですか？設定方法の詳細については、$$Reddit のスレッド$$をご覧ください。</string>
     <string name="sim_not_available">SIMが利用できません</string>
     <string name="battery_level">バッテリー</string>
     <string name="connecting">接続中…</string>

@@ -1,4 +1,4 @@
-package be.casperverswijvelt.tiles.shizuku
+package be.casperverswijvelt.tiles.shevery
 
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize

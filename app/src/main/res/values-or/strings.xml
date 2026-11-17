@@ -34,7 +34,7 @@
     <string name="home">ଗୃହ</string>
     <string name="app_info">ଆପ୍ ସୂଚନା</string>
     <string name="version">ସଂସ୍କରଣ</string>
-    <string name="shizuku_description">Shevery ଅଣ-Root ଡିଭାଇସ୍‌ଗୁଡ଼ିକରେ ADB ମାଧ୍ୟମରେ ସାଧାରଣ ଆପ୍‌ଗୁଡ଼ିକୁ ଅଧିକାରପ୍ରାପ୍ତ ସୁବିଧା ସହିତ ସିଧାସଳଖ ସିଷ୍ଟମ୍ API ବ୍ୟବହାର କରିବାକୁ ଅନୁମତି ଦିଏ</string>
+    <string name="shevery_description">Shevery ଅଣ-Root ଡିଭାଇସ୍‌ଗୁଡ଼ିକରେ ADB ମାଧ୍ୟମରେ ସାଧାରଣ ଆପ୍‌ଗୁଡ଼ିକୁ ଅଧିକାରପ୍ରାପ୍ତ ସୁବିଧା ସହିତ ସିଧାସଳଖ ସିଷ୍ଟମ୍ API ବ୍ୟବହାର କରିବାକୁ ଅନୁମତି ଦିଏ</string>
     <string name="root_description">ଆପଣଙ୍କ ଫୋନ୍ Root ହୋଇଥିଲେ Shell ସ୍ତରର ଆକ୍ସେସ୍ ପାଇବାର ସବୁଠାରୁ ସରଳ ଉପାୟ</string>
     <string name="auto">ସ୍ୱୟଂଚାଳିତ</string>
     <string name="ok">ଠିକ୍ ଅଛି</string>
@@ -61,9 +61,9 @@
     </plurals>
     <string name="allow_root_access">Root ଆକ୍ସେସ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
     <string name="allow_root_access_description">ଦୟାକରି ଆପଣଙ୍କ Root ପରିଚାଳନା ଆପ୍‌ରେ (ଯଥା Magisk Manager) \'Better Internet Tiles\' ଆପ୍‌କୁ Root ଆକ୍ସେସ୍ ଅନୁମତି ଦିଅନ୍ତୁ।</string>
-    <string name="allow_shizuku_access">Shevery ଆକ୍ସେସ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
-    <string name="allow_shizuku_access_description">ଦୟାକରି ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ \'Better Internet Tiles\' ଆପ୍‌କୁ Shevery ଆପ୍‌ରେ ଆକ୍ସେସ୍ ଅନୁମତି ମିଳିଛି ଏବଂ Shevery ପ୍ରୋସେସ୍ ଚାଲୁ ଅଛି।</string>
-    <string name="auto_start_shizuku_description">ଆପଣ ଜାଣନ୍ତି କି Root ବିନା ମଧ୍ୟ ଡିଭାଇସ୍ ବୁଟ୍ ହେବା ସମୟରେ Shevery କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଆରମ୍ଭ କରିପାରିବେ? ଏହା କିପରି ସେଟ୍ ଅପ୍ କରିବେ ଜାଣିବା ପାଇଁ $$ଏହି Reddit ଥ୍ରେଡ୍$$ ଦେଖନ୍ତୁ।</string>
+    <string name="allow_shevery_access">Shevery ଆକ୍ସେସ୍ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="allow_shevery_access_description">ଦୟାକରି ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ \'Better Internet Tiles\' ଆପ୍‌କୁ Shevery ଆପ୍‌ରେ ଆକ୍ସେସ୍ ଅନୁମତି ମିଳିଛି ଏବଂ Shevery ପ୍ରୋସେସ୍ ଚାଲୁ ଅଛି।</string>
+    <string name="auto_start_shevery_description">ଆପଣ ଜାଣନ୍ତି କି Root ବିନା ମଧ୍ୟ ଡିଭାଇସ୍ ବୁଟ୍ ହେବା ସମୟରେ Shevery କୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଆରମ୍ଭ କରିପାରିବେ? ଏହା କିପରି ସେଟ୍ ଅପ୍ କରିବେ ଜାଣିବା ପାଇଁ $$ଏହି Reddit ଥ୍ରେଡ୍$$ ଦେଖନ୍ତୁ।</string>
     <string name="sim_not_available">SIM ଉପଲବ୍ଧ ନାହିଁ</string>
     <string name="battery_level">ବ୍ୟାଟେରୀ</string>
     <string name="connecting">ସଂଯୋଗ ହେଉଛି…</string>

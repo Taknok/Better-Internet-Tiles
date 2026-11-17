@@ -252,8 +252,8 @@ fun getShellAccessRequiredDialog(context: Context): AlertDialogData {
         messageResource = R.string.shell_access_not_set_up,
         positiveButtonResource = R.string.ok,
         onPositiveButtonClicked = {
-            if (ShizukuUtil.shizukuAvailable) {
-                ShizukuUtil.requestShizukuPermission { }
+            if (SheveryUtil.sheveryAvailable) {
+                SheveryUtil.requestSheveryPermission { }
             } else {
                 context.startActivity(intent)
             }
@@ -301,11 +301,11 @@ suspend fun executeShellCommand(command: Array<String>, context: Context): Shell
                 }
             }
         }
-        ShellMethod.SHIZUKU -> {
-            if (ShizukuUtil.hasShizukuPermission()) {
-                executeShizukuCommand(command, context)
+        ShellMethod.SHEVERY -> {
+            if (SheveryUtil.hasSheveryPermission()) {
+                executeSheveryCommand(command, context)
             } else {
-                Log.w(TAG, "Shizuku requested but permission not granted")
+                Log.w(TAG, "Shevery requested but permission not granted")
                 null
             }
         }
@@ -316,9 +316,9 @@ suspend fun executeShellCommand(command: Array<String>, context: Context): Shell
                     val cmd = command.joinToString(separator = " ")
                     Shell.cmd(cmd).exec()
                 }
-            } else if (ShizukuUtil.hasShizukuPermission()) {
+            } else if (SheveryUtil.hasSheveryPermission()) {
                 Log.d(TAG, "Auto: using Shevery")
-                executeShizukuCommand(command, context)
+                executeSheveryCommand(command, context)
             } else {
                 Log.w(TAG, "Auto: No shell access available")
                 null
@@ -335,10 +335,10 @@ suspend fun executeShellCommand(command: Array<String>, context: Context): Shell
     return result
 }
 
-private suspend fun executeShizukuCommand(command: Array<String>, context: Context): Shell.Result {
-    Log.d(TAG, "executeShizukuCommand: ${command.contentToString()}")
-    val result = ShizukuUtil.executeCommand(command, context)
-    Log.d(TAG, "executeShizukuCommand result: code=${result.exitCode}")
+private suspend fun executeSheveryCommand(command: Array<String>, context: Context): Shell.Result {
+    Log.d(TAG, "executeSheveryCommand: ${command.contentToString()}")
+    val result = SheveryUtil.executeCommand(command, context)
+    Log.d(TAG, "executeSheveryCommand result: code=${result.exitCode}")
     return object : Shell.Result() {
         override fun getOut(): MutableList<String> {
             return result.stdout.toMutableList()
@@ -368,8 +368,8 @@ fun executeShellCommandAsync(
 }
 
 /**
- * Check if app has shell access (either root or shizuku).
- * If shell access is detected, the shizuku detection service is automatically stopped
+ * Check if app has shell access (either root or shevery).
+ * If shell access is detected, the shevery detection service is automatically stopped
  */
 fun hasShellAccess(context: Context): Boolean {
 
@@ -380,9 +380,9 @@ fun hasShellAccess(context: Context): Boolean {
 
     return when (shellMethod) {
         ShellMethod.ROOT -> Shell.isAppGrantedRoot() == true
-        ShellMethod.SHIZUKU -> ShizukuUtil.hasShizukuPermission()
+        ShellMethod.SHEVERY -> SheveryUtil.hasSheveryPermission()
         ShellMethod.AUTO -> {
-            Shell.isAppGrantedRoot() == true || ShizukuUtil.hasShizukuPermission()
+            Shell.isAppGrantedRoot() == true || SheveryUtil.hasSheveryPermission()
         }
     }
 }

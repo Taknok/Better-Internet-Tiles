@@ -34,7 +34,7 @@
     <string name="home">Inicio</string>
     <string name="app_info">Información de la aplicación</string>
     <string name="version">versión</string>
-    <string name="shizuku_description">Shevery permite que las aplicaciones normales utilicen directamente las API del sistema con privilegios elevados mediante ADB en dispositivos no rooteados</string>
+    <string name="shevery_description">Shevery permite que las aplicaciones normales utilicen directamente las API del sistema con privilegios elevados mediante ADB en dispositivos no rooteados</string>
     <string name="root_description">La forma más sencilla de obtener acceso a nivel de shell cuando el teléfono está rooteado</string>
     <string name="auto">Automático</string>
     <string name="ok">Aceptar</string>
@@ -62,9 +62,9 @@
     </plurals>
     <string name="allow_root_access">Permitir el acceso root</string>
     <string name="allow_root_access_description">Por favor, permite el acceso root a la aplicación «Better Internet Tiles» en tu aplicación de gestión de root (por ejemplo, Magisk Manager).</string>
-    <string name="allow_shizuku_access">Permitir el acceso a Shevery</string>
-    <string name="allow_shizuku_access_description">Por favor, asegúrate de que «Better Internet Tiles» tiene acceso a través de la aplicación Shevery y de que el proceso de Shevery está en ejecución.</string>
-    <string name="auto_start_shizuku_description">¿Sabías que puedes iniciar automáticamente Shevery cuando se inicia el dispositivo, sin necesidad de root? Echa un vistazo a $$este hilo de Reddit$$ para obtener más información sobre cómo configurarlo.</string>
+    <string name="allow_shevery_access">Permitir el acceso a Shevery</string>
+    <string name="allow_shevery_access_description">Por favor, asegúrate de que «Better Internet Tiles» tiene acceso a través de la aplicación Shevery y de que el proceso de Shevery está en ejecución.</string>
+    <string name="auto_start_shevery_description">¿Sabías que puedes iniciar automáticamente Shevery cuando se inicia el dispositivo, sin necesidad de root? Echa un vistazo a $$este hilo de Reddit$$ para obtener más información sobre cómo configurarlo.</string>
     <string name="sim_not_available">Tarjeta SIM no disponible</string>
     <string name="battery_level">batería</string>
     <string name="connecting">Conectando…</string>

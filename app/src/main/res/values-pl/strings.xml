@@ -34,7 +34,7 @@
     <string name="home">Strona główna</string>
     <string name="app_info">Informacje o aplikacji</string>
     <string name="version">Wersja</string>
-    <string name="shizuku_description">Shevery umożliwia zwykłym aplikacjom bezpośrednie korzystanie z systemowych interfejsów API z podwyższonymi uprawnieniami za pomocą ADB na urządzeniach bez roota</string>
+    <string name="shevery_description">Shevery umożliwia zwykłym aplikacjom bezpośrednie korzystanie z systemowych interfejsów API z podwyższonymi uprawnieniami za pomocą ADB na urządzeniach bez roota</string>
     <string name="root_description">Najprostszy sposób na uzyskanie dostępu na poziomie powłoki, gdy telefon ma uprawnienia root</string>
     <string name="auto">Automatycznie</string>
     <string name="ok">OK</string>
@@ -63,9 +63,9 @@
     </plurals>
     <string name="allow_root_access">Zezwól na dostęp root</string>
     <string name="allow_root_access_description">Zezwól aplikacji „Better Internet Tiles” na dostęp root w aplikacji do zarządzania uprawnieniami root (np. Magisk Manager).</string>
-    <string name="allow_shizuku_access">Zezwól na dostęp do Shevery</string>
-    <string name="allow_shizuku_access_description">Upewnij się, że aplikacja „Better Internet Tiles” ma przyznany dostęp w aplikacji Shevery oraz że proces Shevery jest uruchomiony.</string>
-    <string name="auto_start_shizuku_description">Czy wiesz, że możesz automatycznie uruchamiać Shevery po włączeniu urządzenia, bez konieczności posiadania roota? Sprawdź $$ten wątek na Reddicie$$, aby dowiedzieć się, jak to skonfigurować.</string>
+    <string name="allow_shevery_access">Zezwól na dostęp do Shevery</string>
+    <string name="allow_shevery_access_description">Upewnij się, że aplikacja „Better Internet Tiles” ma przyznany dostęp w aplikacji Shevery oraz że proces Shevery jest uruchomiony.</string>
+    <string name="auto_start_shevery_description">Czy wiesz, że możesz automatycznie uruchamiać Shevery po włączeniu urządzenia, bez konieczności posiadania roota? Sprawdź $$ten wątek na Reddicie$$, aby dowiedzieć się, jak to skonfigurować.</string>
     <string name="sim_not_available">Karta SIM niedostępna</string>
     <string name="battery_level">bateria</string>
     <string name="connecting">Łączenie…</string>

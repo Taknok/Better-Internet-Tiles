@@ -34,7 +34,7 @@
     <string name="home">Kezdőlap</string>
     <string name="app_info">Alkalmazásinfó</string>
     <string name="version">verzió</string>
-    <string name="shizuku_description">A Shevery lehetővé teszi a normál alkalmazások számára, hogy a rendszer API-it közvetlenül, emelt jogosultságokkal használják az ADB segítségével a nem rootolt eszközökön</string>
+    <string name="shevery_description">A Shevery lehetővé teszi a normál alkalmazások számára, hogy a rendszer API-it közvetlenül, emelt jogosultságokkal használják az ADB segítségével a nem rootolt eszközökön</string>
     <string name="root_description">A legegyszerűbb módja a shell szintű hozzáférés megszerzésének, ha a telefon rootolt</string>
     <string name="auto">Automatikus</string>
     <string name="ok">Oké</string>
@@ -61,9 +61,9 @@
     </plurals>
     <string name="allow_root_access">Root hozzáférés engedélyezése</string>
     <string name="allow_root_access_description">Engedélyezze a root hozzáférést a \"Better Internet Tiles\" alkalmazás számára a root-kezelő alkalmazásban (pl. Magisk Manager)</string>
-    <string name="allow_shizuku_access">Shevery hozzáférés engedélyezése</string>
-    <string name="allow_shizuku_access_description">Győződjön meg róla, hogy a \'Better Internet Tiles\' hozzá tud férni a Shevery alkalmazáshoz, és hogy a Shevery folyamat fut</string>
-    <string name="auto_start_shizuku_description">Tudta, hogy a Shevery automatikusan elindulhat, amikor a készüléke elindul, anélkül, hogy root-ra lenne szüksége\? Nézze meg $$ezt a reddit fórumot$$ ennek beállításához és további információkért.</string>
+    <string name="allow_shevery_access">Shevery hozzáférés engedélyezése</string>
+    <string name="allow_shevery_access_description">Győződjön meg róla, hogy a \'Better Internet Tiles\' hozzá tud férni a Shevery alkalmazáshoz, és hogy a Shevery folyamat fut</string>
+    <string name="auto_start_shevery_description">Tudta, hogy a Shevery automatikusan elindulhat, amikor a készüléke elindul, anélkül, hogy root-ra lenne szüksége\? Nézze meg $$ezt a reddit fórumot$$ ennek beállításához és további információkért.</string>
     <string name="sim_not_available">SIM nem elérhető</string>
     <string name="battery_level">akkumulátor</string>
     <string name="connecting">Csatlakozás…</string>

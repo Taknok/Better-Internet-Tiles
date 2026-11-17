@@ -34,7 +34,7 @@
     <string name="home">主页</string>
     <string name="app_info">应用信息</string>
     <string name="version">版本</string>
-    <string name="shizuku_description">Shevery 允许普通应用在非 Root 设备上通过 ADB 使用提升权限直接调用系统 API。</string>
+    <string name="shevery_description">Shevery 允许普通应用在非 Root 设备上通过 ADB 使用提升权限直接调用系统 API。</string>
     <string name="root_description">在已 Root 的设备上获取 Shell 级别访问权限的最简单方式。</string>
     <string name="auto">自动</string>
     <string name="ok">确定</string>
@@ -60,9 +60,9 @@
     </plurals>
     <string name="allow_root_access">允许 Root 访问</string>
     <string name="allow_root_access_description">请在 Root 管理应用（例如 Magisk Manager）中允许“Better Internet Tiles”应用获取 Root 权限。</string>
-    <string name="allow_shizuku_access">允许 Shevery 访问</string>
-    <string name="allow_shizuku_access_description">请确保“Better Internet Tiles”已获得 Shevery 的授权，并且 Shevery 进程正在运行。</string>
-    <string name="auto_start_shizuku_description">你知道吗？无需 Root 即可在设备启动时自动启动 Shevery！查看 $$这个 Reddit 帖子$$，了解如何进行设置。</string>
+    <string name="allow_shevery_access">允许 Shevery 访问</string>
+    <string name="allow_shevery_access_description">请确保“Better Internet Tiles”已获得 Shevery 的授权，并且 Shevery 进程正在运行。</string>
+    <string name="auto_start_shevery_description">你知道吗？无需 Root 即可在设备启动时自动启动 Shevery！查看 $$这个 Reddit 帖子$$，了解如何进行设置。</string>
     <string name="sim_not_available">SIM 卡不可用</string>
     <string name="battery_level">电量</string>
     <string name="connecting">正在连接…</string>

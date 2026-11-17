@@ -64,7 +64,7 @@ import be.casperverswijvelt.unifiedinternetqs.data.ShellMethod
 import be.casperverswijvelt.unifiedinternetqs.ui.components.AlertDialog
 import be.casperverswijvelt.unifiedinternetqs.ui.components.OnLifecycleEvent
 import be.casperverswijvelt.unifiedinternetqs.util.AlertDialogData
-import be.casperverswijvelt.unifiedinternetqs.util.ShizukuUtil
+import be.casperverswijvelt.unifiedinternetqs.util.SheveryUtil
 import be.casperverswijvelt.unifiedinternetqs.util.enforceWriteSecureSettingsPermission
 import com.topjohnwu.superuser.Shell
 import kotlinx.coroutines.launch
@@ -128,7 +128,7 @@ fun ShellMethodPage(
             ) {
                 listOf(
                     ShellMethod.ROOT,
-                    ShellMethod.SHIZUKU
+                    ShellMethod.SHEVERY
                 ).forEach { method ->
                     val selected = method == selectedShellMethod
                     var granted by remember { mutableStateOf(method.isGranted()) }
@@ -149,8 +149,8 @@ fun ShellMethodPage(
                                         afterPermissionRequested(method)
                                     }
                                 }
-                                ShellMethod.SHIZUKU -> {
-                                    ShizukuUtil.requestShizukuPermission { granted ->
+                                ShellMethod.SHEVERY -> {
+                                    SheveryUtil.requestSheveryPermission { granted ->
                                         afterPermissionRequested(method)
                                         if (granted) {
                                             coroutineScope.launch {
@@ -245,7 +245,7 @@ fun ShellMethodPage(
                     modifier = Modifier.alpha(.65f)
                 ) {
                     val annotatedLinkString: AnnotatedString = buildAnnotatedString {
-                        val description = stringResource(R.string.auto_start_shizuku_description)
+                        val description = stringResource(R.string.auto_start_shevery_description)
                         val linkIndicator = "$$"
                         val descriptionReplaced = description.replace(linkIndicator, "")
                         val startIndex = description.indexOf(linkIndicator)

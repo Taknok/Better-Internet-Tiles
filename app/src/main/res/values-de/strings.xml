@@ -34,7 +34,7 @@
     <string name="home">Startpagina</string>
     <string name="app_info">App-informatie</string>
     <string name="version">versie</string>
-    <string name="shizuku_description">Shevery stelt gewone apps in staat om rechtstreeks systeem-API\'s te gebruiken met verhoogde rechten via ADB op apparaten zonder roottoegang</string>
+    <string name="shevery_description">Shevery stelt gewone apps in staat om rechtstreeks systeem-API\'s te gebruiken met verhoogde rechten via ADB op apparaten zonder roottoegang</string>
     <string name="root_description">De eenvoudigste manier om toegang op shell-niveau te verkrijgen als je telefoon geroot is</string>
     <string name="auto">Automatisch</string>
     <string name="ok">OK</string>
@@ -61,9 +61,9 @@
     </plurals>
     <string name="allow_root_access">Root-toegang toestaan</string>
     <string name="allow_root_access_description">Sta root-toegang voor de applicatie \'Better Internet Tiles\' toe in je rootbeheerapplicatie (bijv. Magisk Manager)</string>
-    <string name="allow_shizuku_access">Shevery-toegang toestaan</string>
-    <string name="allow_shizuku_access_description">Zorg ervoor dat \'Better Internet Tiles\' toegang heeft tot de Shevery-applicatie en dat het Shevery-proces actief is</string>
-    <string name="auto_start_shizuku_description">Wist je dat je Shevery automatisch kunt starten wanneer je apparaat opstart, zonder roottoegang? Bekijk $$deze Reddit-discussie$$ voor meer informatie over hoe je dit kunt instellen.</string>
+    <string name="allow_shevery_access">Shevery-toegang toestaan</string>
+    <string name="allow_shevery_access_description">Zorg ervoor dat \'Better Internet Tiles\' toegang heeft tot de Shevery-applicatie en dat het Shevery-proces actief is</string>
+    <string name="auto_start_shevery_description">Wist je dat je Shevery automatisch kunt starten wanneer je apparaat opstart, zonder roottoegang? Bekijk $$deze Reddit-discussie$$ voor meer informatie over hoe je dit kunt instellen.</string>
     <string name="sim_not_available">SIM-kaart niet beschikbaar</string>
     <string name="battery_level">batterij</string>
     <string name="connecting">Verbinden…</string>

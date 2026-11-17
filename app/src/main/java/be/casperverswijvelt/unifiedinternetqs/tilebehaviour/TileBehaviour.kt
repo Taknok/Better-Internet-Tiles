@@ -59,9 +59,9 @@ abstract class TileBehaviour(
         android.util.Log.d("TileBehaviour", "checkShellAccess for $tileName: $hasAccess")
         if (!hasAccess) {
 
-            // Either root or Shizuku access is needed to enable/disable a tile.
+            // Either root or Shevery access is needed to enable/disable a tile.
             //  There is currently no other way to do this, so this functionality will not work
-            //  without root or Shizuku access.
+            //  without root or Shevery access.
             showDialog(getShellAccessRequiredDialog(context))
             return false
         }

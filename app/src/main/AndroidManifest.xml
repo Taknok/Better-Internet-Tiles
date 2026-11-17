@@ -23,7 +23,6 @@
     <uses-permission android:name="com.hamondev.shevery.permission.PRIVILEGED_API" />
 
     <queries>
-        <package android:name="moe.shizuku.privileged.api" />
         <package android:name="com.hamondev.shevery" />
     </queries>
 

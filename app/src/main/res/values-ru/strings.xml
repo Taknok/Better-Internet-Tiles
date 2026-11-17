@@ -34,7 +34,7 @@
     <string name="home">Главная</string>
     <string name="app_info">Информация о приложении</string>
     <string name="version">Версия</string>
-    <string name="shizuku_description">Shevery позволяет обычным приложениям использовать системные API напрямую с повышенными привилегиями с помощью ADB на устройствах без прав супер-пользователя</string>
+    <string name="shevery_description">Shevery позволяет обычным приложениям использовать системные API напрямую с повышенными привилегиями с помощью ADB на устройствах без прав супер-пользователя</string>
     <string name="root_description">Самый простой способ получить доступ к командной оболочке, если на вашем телефоне есть root-права</string>
     <string name="auto">Авто</string>
     <string name="ok">Ок</string>
@@ -63,9 +63,9 @@
     </plurals>
     <string name="allow_root_access">Разрешить доступ к правам супер-пользователя</string>
     <string name="allow_root_access_description">Разрешите root-доступ для приложения «Better Internet Tiles» в вашем приложении для управления root-доступом (например, Magisk Manager)</string>
-    <string name="allow_shizuku_access">Доступ к Shevery</string>
-    <string name="allow_shizuku_access_description">Убедитесь, что приложению «Better Internet Tiles» предоставлен доступ к приложению Shevery и что процесс Shevery запущен</string>
-    <string name="auto_start_shizuku_description">А вы знали, что можно автоматически запускать Shevery при загрузке устройства, и для этого не нужен root? Загляните в $$ветку на Reddit$$ для получения дополнительной информации о том, как это настроить.</string>
+    <string name="allow_shevery_access">Доступ к Shevery</string>
+    <string name="allow_shevery_access_description">Убедитесь, что приложению «Better Internet Tiles» предоставлен доступ к приложению Shevery и что процесс Shevery запущен</string>
+    <string name="auto_start_shevery_description">А вы знали, что можно автоматически запускать Shevery при загрузке устройства, и для этого не нужен root? Загляните в $$ветку на Reddit$$ для получения дополнительной информации о том, как это настроить.</string>
     <string name="sim_not_available">SIM-карта недоступна</string>
     <string name="battery_level">Батарея</string>
     <string name="connecting">Подключение…</string>

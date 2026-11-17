@@ -36,8 +36,8 @@
     <string name="home">سەرەتا</string>
     <string name="app_info">زانیاری ئەپ</string>
     <string name="version">وەشان</string>
-    <string name="shizuku" translatable="false">Shevery</string>
-    <string name="shizuku_description">Shevery ڕێگە بە ئەپە ئاساییەکان دەدات بە بەکارهێنانی ADB لەسەر ئامێرە بێ Root ـەکان، بە دەسەڵاتی بەرزکراوەوە ڕاستەوخۆ API ـەکانی سیستەم بەکاربهێنن</string>
+    <string name="shevery" translatable="false">Shevery</string>
+    <string name="shevery_description">Shevery ڕێگە بە ئەپە ئاساییەکان دەدات بە بەکارهێنانی ADB لەسەر ئامێرە بێ Root ـەکان، بە دەسەڵاتی بەرزکراوەوە ڕاستەوخۆ API ـەکانی سیستەم بەکاربهێنن</string>
     <string name="root" translatable="false">Root</string>
     <string name="root_description">سادەترین ڕێگا بۆ بەدەستهێنانی دەسەڵاتی ئاستی Shell لەسەر مۆبایلی Root کراو</string>
     <string name="auto">خۆکار</string>
@@ -66,9 +66,9 @@
     </plurals>
     <string name="allow_root_access">ڕێگەدان بە دەسەڵاتی Root</string>
     <string name="allow_root_access_description">تکایە لە ئەپی بەڕێوەبردنی Root ـەکەت (بۆ نموونە Magisk Manager) ڕێگە بە ئەپی \'Better Internet Tiles\' بدە بۆ بەکارهێنانی دەسەڵاتی Root</string>
-    <string name="allow_shizuku_access">ڕێگەدان بە دەسەڵاتی Shevery</string>
-    <string name="allow_shizuku_access_description">تکایە دڵنیا ببەوە کە ئەپی \'Better Internet Tiles\' مۆڵەتی بەکارهێنانی Shevery ـی پێدراوە و پرۆسەی Shevery کاردەکات</string>
-    <string name="auto_start_shizuku_description">ئایا دەزانیت دەتوانیت Shevery بە شێوەیەکی خۆکار لە کاتی هەڵکردنەوەی ئامێرەکەتدا دەستپێبکەیت، بەبێ پێویستی بە Root؟ بۆ زانیاری زیاتر لەسەر چۆنیەتی ڕێکخستنی، ئەم بابەتەی Reddit ببینە: $$this reddit thread$$.</string>
+    <string name="allow_shevery_access">ڕێگەدان بە دەسەڵاتی Shevery</string>
+    <string name="allow_shevery_access_description">تکایە دڵنیا ببەوە کە ئەپی \'Better Internet Tiles\' مۆڵەتی بەکارهێنانی Shevery ـی پێدراوە و پرۆسەی Shevery کاردەکات</string>
+    <string name="auto_start_shevery_description">ئایا دەزانیت دەتوانیت Shevery بە شێوەیەکی خۆکار لە کاتی هەڵکردنەوەی ئامێرەکەتدا دەستپێبکەیت، بەبێ پێویستی بە Root؟ بۆ زانیاری زیاتر لەسەر چۆنیەتی ڕێکخستنی، ئەم بابەتەی Reddit ببینە: $$this reddit thread$$.</string>
     <string name="sim_not_available">SIM بەردەست نییە</string>
     <string name="battery_level">باتری</string>
     <string name="connecting">خەریکی پەیوەندیکردن…</string>

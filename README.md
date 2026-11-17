@@ -18,9 +18,9 @@ Tapping the new unified internet tile will simply toggle between Wi-Fi and mobil
 **This has been tested and confirmed working on Pixel devices running Android 12 and 13, but other devices will probably work too.**
 
 ## Shell access required
-Shell access is required to enable/disable Wi-Fi and mobile data, as well as for reading the SSID of the current Wi-Fi network. This can be granted using regular root, or by using the Shizuku application. Shizuku can be started using either adb or wireless debugging (or root, but then you might as wel use direct root access instead). The Sui and Riru magisk modules can also be used as an alternative to the Shizuku application.
+Shell access is required to enable/disable Wi-Fi and mobile data, as well as for reading the SSID of the current Wi-Fi network. This can be granted using regular root, or by using the Shevery application. Shevery can be started using either adb or wireless debugging (or root, but then you might as wel use direct root access instead). The Sui and Riru magisk modules can also be used as an alternative to the Shevery application.
 
-**Beware that if you do use Shizuku without root, you will need to start the Shizuku server each time you reboot the device.** You can do this without a PC using the wireless debugging method, so it is not that big of an issue, but it is something to keep in mind.
+**Beware that if you do use Shevery without root, you will need to start the Shevery server each time you reboot the device.** You can do this without a PC using the wireless debugging method, so it is not that big of an issue, but it is something to keep in mind.
 
 ## Features
 - An improved unified Internet tile where you can tap to toggle between Wi-Fi and mobile data (visually very similar to the stock Android 12 tile, but more functional)
@@ -30,10 +30,10 @@ Shell access is required to enable/disable Wi-Fi and mobile data, as well as for
 
 ## How to install
 - Download and install the app using either the [Google Play Store](https://play.google.com/store/apps/details?id=be.casperverswijvelt.unifiedinternetqs), the [F-Droid app store](https://f-droid.org/packages/be.casperverswijvelt.unifiedinternetqs), or by getting the 'app-release.apk' file from the [latest release in the GitHub repository](https://github.com/CasperVerswijvelt/Unified-Internet-QS/releases/latest).
-- Open the app, and click on the 'Request Shizuku access' or 'Request root access' button, depending on which method of Shell access you prefer.
-- Only if you are using Shizuku:
-  - You must start the Shizuku server each time the device is booted. Follow the instructions in the Shizuku application.
-  - There is a persistent notification to allow a foreground service to start, so Shizuku can detect the process without having to manually open the 'Better Internet Tiles' application. You can just hide this notification without any issue.
+- Open the app, and click on the 'Request Shevery access' or 'Request root access' button, depending on which method of Shell access you prefer.
+- Only if you are using Shevery:
+  - You must start the Shevery server each time the device is booted. Follow the instructions in the Shevery application.
+  - There is a persistent notification to allow a foreground service to start, so Shevery can detect the process without having to manually open the 'Better Internet Tiles' application. You can just hide this notification without any issue.
 - Edit your quicksettings layout, drag your desired tile to the top and remove the original internet tile.
 If you are on Android 13 or higher, you can also add them using the shortcut buttons within the app.
 - Enjoy easier switching between mobile data and Wi-Fi with just a single tap!

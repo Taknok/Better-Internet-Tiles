@@ -34,7 +34,7 @@
     <string name="home">Accueil</string>
     <string name="app_info">Infos appli</string>
     <string name="version">version</string>
-    <string name="shizuku_description">Shevery permet aux applications normales d\'utiliser directement les API système avec des privilèges élevés via ADB sur les appareils non rootés</string>
+    <string name="shevery_description">Shevery permet aux applications normales d\'utiliser directement les API système avec des privilèges élevés via ADB sur les appareils non rootés</string>
     <string name="root_description">La façon la plus simple d\'obtenir un accès au shell sur un téléphone rooté</string>
     <string name="auto">Auto</string>
     <string name="ok">OK</string>
@@ -62,9 +62,9 @@
     </plurals>
     <string name="allow_root_access">Autoriser l\'accès root</string>
     <string name="allow_root_access_description">Veuillez autoriser l\'accès root pour l\'application Better Internet Tiles dans votre gestionnaire de root (par ex. : Magisk Manager)</string>
-    <string name="allow_shizuku_access">Autoriser l\'accès Shevery</string>
-    <string name="allow_shizuku_access_description">Assurez-vous que l\'application Better Internet Tiles a accès à Shevery et que le processus Shevery est en cours d\'exécution</string>
-    <string name="auto_start_shizuku_description">Saviez-vous que vous pouvez lancer Shevery automatiquement au démarrage de votre appareil, sans accès root ? Consultez $$ce fil Reddit$$ pour savoir comment faire.</string>
+    <string name="allow_shevery_access">Autoriser l\'accès Shevery</string>
+    <string name="allow_shevery_access_description">Assurez-vous que l\'application Better Internet Tiles a accès à Shevery et que le processus Shevery est en cours d\'exécution</string>
+    <string name="auto_start_shevery_description">Saviez-vous que vous pouvez lancer Shevery automatiquement au démarrage de votre appareil, sans accès root ? Consultez $$ce fil Reddit$$ pour savoir comment faire.</string>
     <string name="sim_not_available">SIM non disponible</string>
     <string name="battery_level">de batterie</string>
     <string name="connecting">Connexion…</string>

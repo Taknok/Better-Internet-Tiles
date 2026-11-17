@@ -34,7 +34,7 @@
     <string name="home">முகப்பு</string>
     <string name="app_info">பயன்பாட்டுத் தகவல்</string>
     <string name="version">பதிப்பு</string>
-    <string name="shizuku_description">ரூட் செய்யப்படாத சாதனங்களில் ADB மூலம் உயர்ந்த சலுகைகளைப் பயன்படுத்தி கணினி API-களை நேரடியாகப் பயன்படுத்த சாதாரண பயன்பாடுகளை Shevery அனுமதிக்கிறது</string>
+    <string name="shevery_description">ரூட் செய்யப்படாத சாதனங்களில் ADB மூலம் உயர்ந்த சலுகைகளைப் பயன்படுத்தி கணினி API-களை நேரடியாகப் பயன்படுத்த சாதாரண பயன்பாடுகளை Shevery அனுமதிக்கிறது</string>
     <string name="root_description">உங்கள் தொலைபேசி ரூட் செய்யப்பட்டிருக்கும்போது ஷெல்-நிலை அணுகலைப் பெறுவதற்கான எளிய வழி</string>
     <string name="auto">தானியங்கு</string>
     <string name="ok">சரி</string>
@@ -61,9 +61,9 @@
     </plurals>
     <string name="allow_root_access">ரூட் அணுகலை அனுமதிக்கவும்</string>
     <string name="allow_root_access_description">உங்கள் ரூட் மேலாண்மைப் பயன்பாட்டில் (எ.கா. Magisk Manager) \'Better Internet Tiles\' பயன்பாட்டிற்கு ரூட் அணுகலை அனுமதிக்கவும்.</string>
-    <string name="allow_shizuku_access">Shevery அணுகலை அனுமதிக்கவும்</string>
-    <string name="allow_shizuku_access_description">\'Better Internet Tiles\' பயன்பாட்டிற்கு Shevery பயன்பாட்டின் மூலம் அணுகல் வழங்கப்பட்டுள்ளதா என்பதையும் Shevery செயல்முறை இயங்கிக்கொண்டிருக்கிறதா என்பதையும் உறுதிப்படுத்தவும்.</string>
-    <string name="auto_start_shizuku_description">உங்கள் சாதனம் துவங்கும்போது ரூட் தேவையின்றி Shevery தானாகவே தொடங்கும்படி அமைக்கலாம் என்பது உங்களுக்குத் தெரியுமா? இதை எவ்வாறு அமைப்பது என்பது பற்றிய கூடுதல் தகவலுக்கு $$இந்த Reddit விவாதத்தை$$ பாருங்கள்.</string>
+    <string name="allow_shevery_access">Shevery அணுகலை அனுமதிக்கவும்</string>
+    <string name="allow_shevery_access_description">\'Better Internet Tiles\' பயன்பாட்டிற்கு Shevery பயன்பாட்டின் மூலம் அணுகல் வழங்கப்பட்டுள்ளதா என்பதையும் Shevery செயல்முறை இயங்கிக்கொண்டிருக்கிறதா என்பதையும் உறுதிப்படுத்தவும்.</string>
+    <string name="auto_start_shevery_description">உங்கள் சாதனம் துவங்கும்போது ரூட் தேவையின்றி Shevery தானாகவே தொடங்கும்படி அமைக்கலாம் என்பது உங்களுக்குத் தெரியுமா? இதை எவ்வாறு அமைப்பது என்பது பற்றிய கூடுதல் தகவலுக்கு $$இந்த Reddit விவாதத்தை$$ பாருங்கள்.</string>
     <string name="sim_not_available">சிம் கிடைக்கவில்லை</string>
     <string name="battery_level">மின்கலம்</string>
     <string name="connecting">இணைக்கப்படுகிறது…</string>

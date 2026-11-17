@@ -34,7 +34,7 @@
     <string name="home">Hjem</string>
     <string name="app_info">Appinformasjon</string>
     <string name="version">versjon</string>
-    <string name="shizuku_description">Shevery lar vanlige apper bruke system-API-er direkte med utvidede rettigheter via ADB på enheter uten root</string>
+    <string name="shevery_description">Shevery lar vanlige apper bruke system-API-er direkte med utvidede rettigheter via ADB på enheter uten root</string>
     <string name="root_description">Den enkleste måten å få tilgang på skallnivå når telefonen din har root-tilgang</string>
     <string name="auto">Automatisk</string>
     <string name="ok">OK</string>
@@ -61,9 +61,9 @@
     </plurals>
     <string name="allow_root_access">Tillat root-tilgang</string>
     <string name="allow_root_access_description">Gi appen «Better Internet Tiles» root-tilgang i root-administrasjonsappen din (f.eks. Magisk Manager).</string>
-    <string name="allow_shizuku_access">Tillat Shevery-tilgang</string>
-    <string name="allow_shizuku_access_description">Kontroller at «Better Internet Tiles» har fått tilgang i Shevery-appen, og at Shevery-prosessen kjører.</string>
-    <string name="auto_start_shizuku_description">Visste du at du kan starte Shevery automatisk når enheten starter opp, helt uten root? Se $$denne Reddit-tråden$$ for mer informasjon om hvordan du setter dette opp.</string>
+    <string name="allow_shevery_access">Tillat Shevery-tilgang</string>
+    <string name="allow_shevery_access_description">Kontroller at «Better Internet Tiles» har fått tilgang i Shevery-appen, og at Shevery-prosessen kjører.</string>
+    <string name="auto_start_shevery_description">Visste du at du kan starte Shevery automatisk når enheten starter opp, helt uten root? Se $$denne Reddit-tråden$$ for mer informasjon om hvordan du setter dette opp.</string>
     <string name="sim_not_available">SIM-kort ikke tilgjengelig</string>
     <string name="battery_level">batteri</string>
     <string name="connecting">Kobler til…</string>

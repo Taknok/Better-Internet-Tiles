@@ -24,4 +24,4 @@
 -dontobfuscate
 
 # Keep CommandResult data class
--keep class be.casperverswijvelt.tiles.shizuku.CommandResult { *; }
+-keep class be.casperverswijvelt.tiles.shevery.CommandResult { *; }

@@ -34,7 +34,7 @@
     <string name="home">الرئيسية</string>
     <string name="app_info">معلومات التطبيق</string>
     <string name="version">الإصدار</string>
-    <string name="shizuku_description">يسمح Shevery للتطبيقات العادية باستخدام واجهات برمجة تطبيقات النظام مباشرةً بصلاحيات مرتفعة عبر ADB على الأجهزة التي لا تحتوي على روت.</string>
+    <string name="shevery_description">يسمح Shevery للتطبيقات العادية باستخدام واجهات برمجة تطبيقات النظام مباشرةً بصلاحيات مرتفعة عبر ADB على الأجهزة التي لا تحتوي على روت.</string>
     <string name="root_description">أبسط طريقة للحصول على صلاحيات على مستوى Shell عندما يكون هاتفك مروّتًا.</string>
     <string name="auto">تلقائي</string>
     <string name="ok">حسنًا</string>
@@ -65,9 +65,9 @@
     </plurals>
     <string name="allow_root_access">السماح بالوصول إلى الروت</string>
     <string name="allow_root_access_description">يرجى السماح لتطبيق \'Better Internet Tiles\' بالوصول إلى الروت من خلال تطبيق إدارة الروت لديك (مثل Magisk Manager).</string>
-    <string name="allow_shizuku_access">السماح بالوصول إلى Shevery</string>
-    <string name="allow_shizuku_access_description">يرجى التأكد من منح تطبيق \'Better Internet Tiles\' صلاحية الوصول إلى تطبيق Shevery وأن عملية Shevery قيد التشغيل.</string>
-    <string name="auto_start_shizuku_description">هل تعلم أنه يمكنك تشغيل Shevery تلقائيًا عند إقلاع جهازك دون الحاجة إلى الروت؟ اطلع على $$هذا الموضوع على Reddit$$ لمعرفة المزيد حول كيفية إعداد ذلك.</string>
+    <string name="allow_shevery_access">السماح بالوصول إلى Shevery</string>
+    <string name="allow_shevery_access_description">يرجى التأكد من منح تطبيق \'Better Internet Tiles\' صلاحية الوصول إلى تطبيق Shevery وأن عملية Shevery قيد التشغيل.</string>
+    <string name="auto_start_shevery_description">هل تعلم أنه يمكنك تشغيل Shevery تلقائيًا عند إقلاع جهازك دون الحاجة إلى الروت؟ اطلع على $$هذا الموضوع على Reddit$$ لمعرفة المزيد حول كيفية إعداد ذلك.</string>
     <string name="sim_not_available">شريحة SIM غير متاحة</string>
     <string name="battery_level">البطارية</string>
     <string name="connecting">جارٍ الاتصال…</string>

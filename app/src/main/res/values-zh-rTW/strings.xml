@@ -34,7 +34,7 @@
     <string name="home">首頁</string>
     <string name="app_info">應用程式資訊</string>
     <string name="version">版本</string>
-    <string name="shizuku_description">Shevery 允許一般應用程式透過 ADB 提高權限，並在非 Root 裝置上直接使用系統 API</string>
+    <string name="shevery_description">Shevery 允許一般應用程式透過 ADB 提高權限，並在非 Root 裝置上直接使用系統 API</string>
     <string name="root_description">若您的裝置已取得 Root，這將是最快速取得殼層存取權限的方式</string>
     <string name="auto">自動</string>
     <string name="ok">確定</string>
@@ -60,9 +60,9 @@
     </plurals>
     <string name="allow_root_access">允許存取 Root</string>
     <string name="allow_root_access_description">請前往您的 Root 管理應用程式並授予 Better Internet Tiles 存取權限（例如 Magisk Manager）</string>
-    <string name="allow_shizuku_access">允許存取 Shevery</string>
-    <string name="allow_shizuku_access_description">請確認 Shevery 服務正在執行，且已授予 Better Internet Tiles 存取權限</string>
-    <string name="auto_start_shizuku_description">您知道無須 Root 即可於每次開機時自動啟動 Shevery 嗎？\n前往 $$Reddit 討論區$$ 了解如何設定及更多資訊。</string>
+    <string name="allow_shevery_access">允許存取 Shevery</string>
+    <string name="allow_shevery_access_description">請確認 Shevery 服務正在執行，且已授予 Better Internet Tiles 存取權限</string>
+    <string name="auto_start_shevery_description">您知道無須 Root 即可於每次開機時自動啟動 Shevery 嗎？\n前往 $$Reddit 討論區$$ 了解如何設定及更多資訊。</string>
     <string name="sim_not_available">SIM 卡無法使用</string>
     <string name="battery_level">電池</string>
     <string name="connecting">連線中…</string>

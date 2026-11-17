@@ -34,7 +34,7 @@
     <string name="home">Trang chủ</string>
     <string name="app_info">Thông tin ứng dụng</string>
     <string name="version">Phiên bản</string>
-    <string name="shizuku_description">Shevery cho phép các ứng dụng thông thường sử dụng trực tiếp API hệ thống với đặc quyền nâng cao thông qua ADB trên các thiết bị chưa được root.</string>
+    <string name="shevery_description">Shevery cho phép các ứng dụng thông thường sử dụng trực tiếp API hệ thống với đặc quyền nâng cao thông qua ADB trên các thiết bị chưa được root.</string>
     <string name="root_description">Cách đơn giản nhất để có quyền truy cập cấp shell khi thiết bị của bạn đã được root.</string>
     <string name="auto">Tự động</string>
     <string name="ok">OK</string>
@@ -60,9 +60,9 @@
     </plurals>
     <string name="allow_root_access">Cho phép truy cập root</string>
     <string name="allow_root_access_description">Hãy cho phép quyền truy cập root cho ứng dụng \'Better Internet Tiles\' trong ứng dụng quản lý quyền root của bạn (VD: Magisk Manager).</string>
-    <string name="allow_shizuku_access">Cho phép truy cập Shevery</string>
-    <string name="allow_shizuku_access_description">Hãy đảm bảo rằng \'Better Internet Tiles\' được cấp quyền truy cập vào Shevery và tiến trình Shevery đang chạy.</string>
-    <string name="auto_start_shizuku_description">Bạn có biết rằng mình có thể tự động khởi động Shevery khi thiết bị bật lên mà không cần root không? Hãy xem $$this reddit thread$$ để biết thêm thông tin về cách thiết lập.</string>
+    <string name="allow_shevery_access">Cho phép truy cập Shevery</string>
+    <string name="allow_shevery_access_description">Hãy đảm bảo rằng \'Better Internet Tiles\' được cấp quyền truy cập vào Shevery và tiến trình Shevery đang chạy.</string>
+    <string name="auto_start_shevery_description">Bạn có biết rằng mình có thể tự động khởi động Shevery khi thiết bị bật lên mà không cần root không? Hãy xem $$this reddit thread$$ để biết thêm thông tin về cách thiết lập.</string>
     <string name="sim_not_available">SIM không khả dụng</string>
     <string name="battery_level">Pin</string>
     <string name="connecting">Đang kết nối…</string>

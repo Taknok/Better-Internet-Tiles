@@ -34,7 +34,7 @@
     <string name="home">홈</string>
     <string name="app_info">앱 정보</string>
     <string name="version">버전</string>
-    <string name="shizuku_description">Shevery는 루팅되지 않은 기기에서도 ADB를 통해 상승된 권한으로 일반 앱이 시스템 API를 직접 사용할 수 있도록 합니다</string>
+    <string name="shevery_description">Shevery는 루팅되지 않은 기기에서도 ADB를 통해 상승된 권한으로 일반 앱이 시스템 API를 직접 사용할 수 있도록 합니다</string>
     <string name="root_description">스마트폰이 루팅된 경우 Shell 수준의 액세스 권한을 얻는 가장 간단한 방법입니다</string>
     <string name="auto">자동</string>
     <string name="ok">확인</string>
@@ -60,9 +60,9 @@
     </plurals>
     <string name="allow_root_access">Root 액세스 허용</string>
     <string name="allow_root_access_description">Root 관리 앱(예: Magisk Manager)에서 \'Better Internet Tiles\' 앱에 대한 Root 액세스를 허용하세요.</string>
-    <string name="allow_shizuku_access">Shevery 액세스 허용</string>
-    <string name="allow_shizuku_access_description">\'Better Internet Tiles\' 앱에 Shevery 액세스 권한이 부여되어 있고 Shevery 프로세스가 실행 중인지 확인하세요.</string>
-    <string name="auto_start_shizuku_description">Root 권한 없이도 기기가 부팅될 때 Shevery를 자동으로 시작할 수 있다는 사실을 알고 계셨나요? 설정 방법에 대한 자세한 내용은 $$이 Reddit 스레드$$를 참조하세요.</string>
+    <string name="allow_shevery_access">Shevery 액세스 허용</string>
+    <string name="allow_shevery_access_description">\'Better Internet Tiles\' 앱에 Shevery 액세스 권한이 부여되어 있고 Shevery 프로세스가 실행 중인지 확인하세요.</string>
+    <string name="auto_start_shevery_description">Root 권한 없이도 기기가 부팅될 때 Shevery를 자동으로 시작할 수 있다는 사실을 알고 계셨나요? 설정 방법에 대한 자세한 내용은 $$이 Reddit 스레드$$를 참조하세요.</string>
     <string name="sim_not_available">SIM을 사용할 수 없음</string>
     <string name="battery_level">배터리</string>
     <string name="connecting">연결 중…</string>
