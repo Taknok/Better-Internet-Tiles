@@ -65,8 +65,6 @@ android {
 }
 
 dependencies {
-    val kotlin_version: String by rootProject.extra
-
     implementation("androidx.core:core-ktx:1.19.1")
     implementation("com.google.android.material:material:1.14.0")
     implementation("androidx.preference:preference-ktx:1.2.1")
