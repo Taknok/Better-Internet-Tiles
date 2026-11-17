@@ -1,8 +1,10 @@
 name: Sync dev with main
 
 on:
-  workflow_call:
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
