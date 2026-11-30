@@ -11,7 +11,7 @@
 
 ## About
 
-This application aims to create a unified internet quick-settings tile, which is actually useful (I'm looking at you, Android 12). Next to this, **separate Wi-Fi and mobile data tiles are also available** if you just want to go back to the behaviour of Android 11 or lower.
+This application aims to create a unified internet quick-settings tile, which is actually useful (I'm looking at you, Android 12). Next to this, **separate Wi-Fi and mobile data tiles are also available** if you just want to go back to the behavior of Android 11 or lower.
 
 Tapping the new unified internet tile will simply toggle between Wi-Fi and mobile data, which is exactly what I want it to do most of the time. This reduces the amount of taps needed from 3 (tap tile, disable Wi-Fi, enable data) to just 1 quick tap. In situations where you still want more control, long pressing the tile will redirect you to the relevant settings page.
 
@@ -24,7 +24,7 @@ Shell access is required to enable/disable Wi-Fi and mobile data, as well as for
 
 ## Features
 - An improved unified Internet tile where you can tap to toggle between Wi-Fi and mobile data (visually very similar to the stock Android 12 tile, but more functional)
-- Separate Wi-Fi and mobile data tiles if you just want to go back to behaviour before Android 12
+- Separate Wi-Fi and mobile data tiles if you just want to go back to behavior before Android 12
 - NFC tile which was apparently also removed 🤷
 - Ability to configure access to the tiles while the phone is locked
 
