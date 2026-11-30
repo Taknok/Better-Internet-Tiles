@@ -112,7 +112,7 @@ fun getWifiIcon(context: Context): Int {
     }
 
     val signalStrength = rssi?.let {
-        // We use 5 levels for our icon visualisation, so we use this deprecated
+        // We use 5 levels for our icon visualization, so we use this deprecated
         //  calculation with 'numLevels' parameter. We don't want to use the system's
         //  level system since it might differ.
         WifiManager.calculateSignalLevel(it, 5) // 0-4

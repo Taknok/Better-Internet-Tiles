@@ -33,11 +33,6 @@ class BITPreferences(private val context: Context) {
             }
         )
 
-        // All caps because legacy
-        private val KEY_INSTALLATION_ID = stringPreferencesKey(
-            "INSTALLATION_ID"
-        )
-
         private val KEY_REQUIRE_UNLOCK = booleanPreferencesKey("require_unlock")
         private val KEY_SHELL_METHOD = stringPreferencesKey("shell_method")
 
@@ -58,19 +53,6 @@ class BITPreferences(private val context: Context) {
     suspend fun setRequireUnlock(requireUnlock: Boolean) {
         context.dataStore.edit {
             it[KEY_REQUIRE_UNLOCK] = requireUnlock
-        }
-    }
-
-    // Installation ID
-
-    val getInstallationId: Flow<String?> = context
-        .dataStore.data.map {
-            it[KEY_INSTALLATION_ID]
-        }
-
-    suspend fun setInstallationId(id: String) {
-        context.dataStore.edit {
-            it[KEY_INSTALLATION_ID] = id
         }
     }
 

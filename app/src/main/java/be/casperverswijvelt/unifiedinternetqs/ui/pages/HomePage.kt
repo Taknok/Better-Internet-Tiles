@@ -53,7 +53,6 @@ import be.casperverswijvelt.unifiedinternetqs.ui.components.VerticalGrid
 import be.casperverswijvelt.unifiedinternetqs.ui.components.buttonBackgroundColor
 import kotlin.math.floor
 
-@OptIn(ExperimentalMaterial3Api::class)
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 @Composable
 fun HomePage(

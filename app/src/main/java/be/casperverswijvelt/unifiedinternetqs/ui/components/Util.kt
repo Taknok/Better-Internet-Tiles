@@ -1,6 +1,5 @@
 package be.casperverswijvelt.unifiedinternetqs.ui.components
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.*
@@ -18,7 +17,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import be.casperverswijvelt.unifiedinternetqs.R
-import be.casperverswijvelt.unifiedinternetqs.extensions.contrastColor
 import be.casperverswijvelt.unifiedinternetqs.ui.pages.DrawableIcon
 import be.casperverswijvelt.unifiedinternetqs.util.AlertDialogData
 
@@ -133,7 +131,6 @@ fun PreferenceCategoryTitle(text: String) {
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LargeTopBarPage(
     title: String,

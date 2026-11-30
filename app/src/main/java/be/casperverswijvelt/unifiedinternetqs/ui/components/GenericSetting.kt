@@ -29,7 +29,6 @@ import be.casperverswijvelt.unifiedinternetqs.settings.ISetting
 import be.casperverswijvelt.unifiedinternetqs.settings.TileChoiceOption
 import be.casperverswijvelt.unifiedinternetqs.tilebehaviour.TileType
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun GenericSetting(setting: ISetting<*>, tileType: TileType? = null) {
     val context = LocalContext.current

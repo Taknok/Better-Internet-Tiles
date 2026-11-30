@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="wifi">Wi-Fi</string>
     <string name="mobile_data">Mobildata</string>
     <string name="nfc">Nærfeltskommunikasjon</string>
@@ -60,9 +60,9 @@
         <item quantity="other">Brukes til %1$s fliser</item>
     </plurals>
     <string name="allow_root_access">Tillat root-tilgang</string>
-    <string name="allow_root_access_description">Gi appen «Better Internet Tiles» root-tilgang i root-administrasjonsappen din (f.eks. Magisk Manager).</string>
+    <string name="allow_root_access_description" tools:ignore="Typos">Gi appen «Better Internet Tiles» root-tilgang i root-administrasjonsappen din (f.eks. Magisk Manager).</string>
     <string name="allow_shevery_access">Tillat Shevery-tilgang</string>
-    <string name="allow_shevery_access_description">Kontroller at «Better Internet Tiles» har fått tilgang i Shevery-appen, og at Shevery-prosessen kjører.</string>
+    <string name="allow_shevery_access_description" tools:ignore="Typos">Kontroller at «Better Internet Tiles» har fått tilgang i Shevery-appen, og at Shevery-prosessen kjører.</string>
     <string name="auto_start_shevery_description">Visste du at du kan starte Shevery automatisk når enheten starter opp, helt uten root? Se $$denne Reddit-tråden$$ for mer informasjon om hvordan du setter dette opp.</string>
     <string name="sim_not_available">SIM-kort ikke tilgjengelig</string>
     <string name="battery_level">batteri</string>
