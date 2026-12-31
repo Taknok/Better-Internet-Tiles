@@ -87,7 +87,7 @@ dependencies {
 
     // Shevery API
     implementation("com.hamondev.shevery.api:api:14.6.4")
-    implementation("com.hamondev.shevery.api:provider:14.6.4")
+    implementation("com.hamondev.shevery.api:provider:14.7.0")
 
     // FreeDroidWarn
     //noinspection GradleDynamicVersion
